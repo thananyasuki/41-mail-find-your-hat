@@ -117,3 +117,18 @@
 [Back to Table of Contents](#table-of-contents)
 
 ---
+## <span style="font-weight:bold; color: black; background-color: pink; padding: 0.5rem 2rem; margin-top: 1rem; border-buttom: none;">Thinking Process </span>
+
+
+<span style="font-weight:bold; color: red;">Workflow Planning:</span>
+
+- รับค่าจาก keyboard >> ปุ่ม w , a , s , d
+- ตรวจสอบเงื่อนไขให้รับค่าได้แค่ w a s d ถ้าใช่ถึงเดินได้ ถ้าไม่ใช่ ให้ขึ้นข้อความ SORRY YOU CAN TYPE ONLY W / A / S / D. PLEASE TYPE AGAINง พร้อมกับให้ user พิมพ์ใหม่ได้เลย
+
+↳ ในกรณีที่พิมพ์ถูก w a s d ถึงเดินต่อได้ 
+- ถ้าเดินไปเจอ hat ถือว่า win เกมจบได้เลย
+
+↳ ถ้าเดินไปเจอ EMPTY ก็จะมีสองทางเลือกคือ 
+- 1. เดินแล้วเจอ hole ถือว่าจบเกม พร้อมขึ้นข้อความบอก user ว่า  GAME OVER! You fell into a hole หรือ เดินออก outsild ก็ถือว่าจบเกมเลยเหมือนกันพร้อมกับข้อความ GAME OVER! You moved outside the field.
+- 2. 
+<img src="image/flowchart.png">
