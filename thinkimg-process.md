@@ -122,13 +122,24 @@
 
 <span style="font-weight:bold; color: red;">Workflow Planning:</span>
 
+- set board ให้เป็น 3*3
 - รับค่าจาก keyboard >> ปุ่ม w , a , s , d
-- ตรวจสอบเงื่อนไขให้รับค่าได้แค่ w a s d ถ้าใช่ถึงเดินได้ ถ้าไม่ใช่ ให้ขึ้นข้อความ SORRY YOU CAN TYPE ONLY W / A / S / D. PLEASE TYPE AGAINง พร้อมกับให้ user พิมพ์ใหม่ได้เลย
+- ตรวจสอบเงื่อนไขให้รับค่าได้แค่ w a s d ถ้าใช่ถึงเดินต่อได้ ถ้าไม่ใช่ ให้ขึ้นข้อความ <span style="color: orange;">SORRY YOU CAN TYPE ONLY W / A / S / D. PLEASE TYPE AGAIN</span> พร้อมกับให้ user พิมพ์ใหม่ได้เลย
 
 ↳ ในกรณีที่พิมพ์ถูก w a s d ถึงเดินต่อได้ 
-- ถ้าเดินไปเจอ hat ถือว่า win เกมจบได้เลย
+- กรณีเดินไปเจอ hat ถือว่า win เกมจบได้เลย
+- กรณีเดินไปเจอ EMPTY ก็จะให้ user ทำการเดินต่อไปได้เรื่อยๆ <span style="font-weight:bold; color: white;">จนกว่าจะจบเกม</span>
 
-↳ ถ้าเดินไปเจอ EMPTY ก็จะมีสองทางเลือกคือ 
-- 1. เดินแล้วเจอ hole ถือว่าจบเกม พร้อมขึ้นข้อความบอก user ว่า  GAME OVER! You fell into a hole หรือ เดินออก outsild ก็ถือว่าจบเกมเลยเหมือนกันพร้อมกับข้อความ GAME OVER! You moved outside the field.
-- 2. 
+↳ วิธีจบเกม มีสองแบบ ** โดยรับค่าแค่ปุ่ม w a s d เท่านั้น ** คือ
+- user เป็นฝ่าย <span style="font-weight:bold; color: green;">ชนะ</span> คือเดินจนกว่าจะเจอ hat พร้อมข้อความว่า <span style="font-weight:bold;">"CONGRATULATIONS! You found the hat."</span>
+- user เป็นฝ่าย <span style="font-weight:bold; color: red;"> Loses</span> มี 2 กรณีด้วยกัน คือ 
+ 
+  <span style="font-weight:bold; color: red;"> กรณีที่ 1</span> เดินไปเจอ (hole) จะถือว่าแพ้จบเกมทันที พร้อมขึ้นข้อความว่า <span style="font-weight:bold;">"GAME OVER! You fell into a hole."</span>
+
+  <span style="font-weight:bold; color: red;"> กรณีที่ 2</span> เดินออกนอกพื้นที่ outside  ก็จะถือว่าแพ้จบเกมทันทีเช่นกัน พร้อมขึ้นข้อความว่า <span style="font-weight:bold;">"GAME OVER! You moved outside the field."</span>
+
+<span style="font-*weight:bold; color: yellow;">Flowchart:</span>
+
+<a href="> https://www.figma.com/board/45uhQFrPRWIvUImszRdyrh/Untitled?node-id=0-1"> Link click </a>
+
 <img src="image/flowchart.png">
